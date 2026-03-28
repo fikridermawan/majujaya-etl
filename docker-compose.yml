@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  db_majujaya:
+    image: mysql:8.0
+    container_name: mysql_majujaya
+    environment:
+      MYSQL_ROOT_PASSWORD: root123
+      MYSQL_DATABASE: db_majujaya
+    ports:
+      - "3306:3306"
+    volumes:
+      # Opsional: Jika ingin database otomatis terisi tabel saat start
+      - ./db:/docker-entrypoint-initdb.d
+    restart: always

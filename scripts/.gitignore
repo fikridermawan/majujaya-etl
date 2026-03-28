@@ -1,0 +1,17 @@
+Python
+
+pycache/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+Data & Logs (Opsional, agar repo tetap bersih)
+
+log/.csv
+report/.csv
+data/*.csv
+
+Database
+
+.DS_Store
